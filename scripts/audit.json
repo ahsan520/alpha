@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01T20:10:59.768Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 19,
-    "monitored": 17
-  },
-  {
     "timestamp": "2026-12-01T20:15:45.948Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
@@ -6816,7 +6809,7 @@
     "monitored": 17
   },
   {
-    "timestamp": "2026-12-01T21:10:58.042Z",
+    "timestamp": "2026-12-01T21:10:58.369Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -6863,7 +6856,7 @@
       {
         "pair": "ETHUSDT",
         "status": "ok",
-        "conv": 6,
+        "conv": 5,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7128,5 +7121,108 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-01T21:10:58.438Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-01T21:10:58.802Z",
+    "job": "leaderboard-decider",
+    "action": "stop_hit",
+    "sym": "BINANCE:NEARUSDT",
+    "price": 3.264,
+    "stop": 3.2651,
+    "entry": 3.2981,
+    "pnlPct": "-1.03",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-01T21:11:00.378Z",
+    "job": "leaderboard-decider",
+    "action": "positions_push_failed",
+    "error": "PUT 409 is at 7898b760364a7dfe1f9b40502eede9c99dd07f84 but expected 0b8797da131f092505126ee1c2fe7ba98b846a34"
+  },
+  {
+    "timestamp": "2026-12-01T21:11:00.382Z",
+    "job": "leaderboard-decider",
+    "action": "history_recorded",
+    "rows": 1,
+    "totalKept": 920
+  },
+  {
+    "timestamp": "2026-12-01T21:11:00.780Z",
+    "job": "leaderboard-decider",
+    "action": "monitor_complete",
+    "openBefore": 17,
+    "openAfter": 17,
+    "alerts": 1
+  },
+  {
+    "timestamp": "2026-12-01T21:11:00.783Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 12 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T21:11:00.788Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-01T21:11:00.790Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-01T21:11:02.980Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 17,
+    "monitored": 17
+  },
+  {
+    "timestamp": "2026-12-01T21:11:09.069Z",
+    "job": "alert-runner",
+    "action": "stop_hit",
+    "sym": "BINANCE:NEARUSDT",
+    "pair": "NEAR",
+    "price": 3.264,
+    "entry": 3.2981,
+    "stop": 3.2651,
+    "pnlPct": "-1.03"
+  },
+  {
+    "timestamp": "2026-12-01T21:11:09.511Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_start",
+    "swept": 0,
+    "remaining": 17
+  },
+  {
+    "timestamp": "2026-12-01T21:11:10.808Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_pushed",
+    "swept": 0,
+    "remaining": 17,
+    "statusChanged": true
   }
 ]
