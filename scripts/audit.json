@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-02T04:15:44.754Z",
-    "job": "leaderboard-decider",
-    "action": "positions_pushed",
-    "count": 3
-  },
-  {
-    "timestamp": "2026-12-02T04:15:44.756Z",
-    "job": "leaderboard-decider",
-    "action": "monitor_complete",
-    "openBefore": 3,
-    "openAfter": 3,
-    "alerts": 0
-  },
-  {
-    "timestamp": "2026-12-02T04:15:44.759Z",
-    "job": "leaderboard-decider",
-    "action": "market_guard",
-    "canBuy": true,
-    "closeAll": false,
-    "sizeMult": 0.25,
-    "reasons": [
-      "Fear & Greed: 12 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
-    ]
-  },
-  {
-    "timestamp": "2026-12-02T04:15:44.762Z",
-    "job": "leaderboard-decider",
-    "action": "position_opened",
-    "pair": "AAVEUSDT",
-    "sym": "BINANCE:AAVEUSDT",
-    "setup": "BREAKOUT",
-    "score": 7
-  },
-  {
-    "timestamp": "2026-12-02T04:15:44.765Z",
-    "job": "leaderboard-decider",
-    "action": "position_opened",
-    "pair": "BTCUSDT",
-    "sym": "BINANCE:BTCUSDT",
-    "setup": "BREAKOUT",
-    "score": 6
-  },
-  {
-    "timestamp": "2026-12-02T04:15:44.767Z",
-    "job": "leaderboard-decider",
-    "action": "position_opened",
-    "pair": "SOLUSDT",
-    "sym": "BINANCE:SOLUSDT",
-    "setup": "BREAKOUT",
-    "score": 6
-  },
-  {
-    "timestamp": "2026-12-02T04:15:44.769Z",
-    "job": "leaderboard-decider",
-    "action": "position_opened",
-    "pair": "SUIUSDT",
-    "sym": "BINANCE:SUIUSDT",
-    "setup": "BREAKOUT",
-    "score": 6
-  },
-  {
-    "timestamp": "2026-12-02T04:15:44.773Z",
-    "job": "leaderboard-decider",
-    "action": "mexc_blocked",
-    "strategy": "topN",
-    "reasons": [
-      "zero balance (paper)"
-    ]
-  },
-  {
-    "timestamp": "2026-12-02T04:15:45.994Z",
-    "job": "leaderboard-decider",
-    "action": "positions_pushed",
-    "count": 7
-  },
-  {
-    "timestamp": "2026-12-02T04:15:46.307Z",
-    "job": "leaderboard-decider",
-    "action": "buy_cycle_complete",
-    "signalsFound": 4,
-    "positionsOpened": 4,
-    "recommended": [
-      "AAVE",
-      "SOL",
-      "SUI"
-    ],
-    "caution": [
-      "AAVE",
-      "SOL",
-      "SUI",
-      "BTC"
-    ]
-  },
-  {
-    "timestamp": "2026-12-02T04:15:46.309Z",
-    "job": "leaderboard-decider",
-    "action": "job_complete"
-  },
-  {
-    "timestamp": "2026-12-02T04:15:50.189Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 7,
-    "monitored": 7
-  },
-  {
     "timestamp": "2026-12-02T04:20:43.890Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
@@ -6268,7 +6162,7 @@
     "monitored": 10
   },
   {
-    "timestamp": "2026-12-02T05:15:43.354Z",
+    "timestamp": "2026-12-02T05:15:44.242Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -6580,5 +6474,108 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-02T05:15:44.304Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-02T05:15:44.810Z",
+    "job": "leaderboard-decider",
+    "action": "stop_hit",
+    "sym": "BINANCE:APTUSDT",
+    "price": 0.382,
+    "stop": 0.382239,
+    "entry": 0.3861,
+    "pnlPct": "-1.06",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:45.814Z",
+    "job": "leaderboard-decider",
+    "action": "positions_push_failed",
+    "error": "PUT 409 is at 66e3e244f814a0b45d05b14b6a81c1fdb45c02b0 but expected 3f25ece78c09193ede6b8a0835a81f7155926b23"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:45.819Z",
+    "job": "leaderboard-decider",
+    "action": "history_recorded",
+    "rows": 1,
+    "totalKept": 935
+  },
+  {
+    "timestamp": "2026-12-02T05:15:46.116Z",
+    "job": "leaderboard-decider",
+    "action": "monitor_complete",
+    "openBefore": 10,
+    "openAfter": 10,
+    "alerts": 1
+  },
+  {
+    "timestamp": "2026-12-02T05:15:46.119Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 12 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-02T05:15:46.124Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-02T05:15:46.125Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:48.057Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 10,
+    "monitored": 10
+  },
+  {
+    "timestamp": "2026-12-02T05:15:50.347Z",
+    "job": "alert-runner",
+    "action": "stop_hit",
+    "sym": "BINANCE:APTUSDT",
+    "pair": "APT",
+    "price": 0.382,
+    "entry": 0.3861,
+    "stop": 0.382239,
+    "pnlPct": "-1.06"
+  },
+  {
+    "timestamp": "2026-12-02T05:15:51.199Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_start",
+    "swept": 0,
+    "remaining": 10
+  },
+  {
+    "timestamp": "2026-12-02T05:15:52.402Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_pushed",
+    "swept": 0,
+    "remaining": 10,
+    "statusChanged": true
   }
 ]
