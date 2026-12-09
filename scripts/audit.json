@@ -1,40 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09T01:30:55.634Z",
-    "job": "leaderboard-decider",
-    "action": "stop_hit",
-    "sym": "BINANCE:XRPUSDT",
-    "price": 0.788,
-    "stop": 0.788436,
-    "entry": 0.7964,
-    "pnlPct": "-1.05",
-    "closeReason": "already_closed"
-  },
-  {
-    "timestamp": "2026-12-09T01:30:55.637Z",
-    "job": "leaderboard-decider",
-    "action": "stop_hit",
-    "sym": "BINANCE:APTUSDT",
-    "price": 0.3541,
-    "stop": 0.354519,
-    "entry": 0.3581,
-    "pnlPct": "-1.12",
-    "closeReason": "already_closed"
-  },
-  {
-    "timestamp": "2026-12-09T01:30:57.569Z",
-    "job": "leaderboard-decider",
-    "action": "positions_pushed",
-    "count": 6
-  },
-  {
-    "timestamp": "2026-12-09T01:30:57.573Z",
-    "job": "leaderboard-decider",
-    "action": "history_recorded",
-    "rows": 2,
-    "totalKept": 894
-  },
-  {
     "timestamp": "2026-12-09T01:30:58.360Z",
     "job": "leaderboard-decider",
     "action": "monitor_complete",
@@ -6882,7 +6847,7 @@
     "monitored": 6
   },
   {
-    "timestamp": "2026-12-09T02:30:55.309Z",
+    "timestamp": "2026-12-09T02:30:53.176Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -6901,7 +6866,7 @@
       {
         "pair": "APTUSDT",
         "status": "ok",
-        "conv": -2,
+        "conv": -3,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6915,7 +6880,7 @@
       {
         "pair": "BTCUSDT",
         "status": "ok",
-        "conv": -3,
+        "conv": -5,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6957,7 +6922,7 @@
       {
         "pair": "LINKUSDT",
         "status": "ok",
-        "conv": -5,
+        "conv": -6,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7020,14 +6985,14 @@
       {
         "pair": "XRPUSDT",
         "status": "ok",
-        "conv": -4,
+        "conv": -5,
         "session": "24/7",
         "assetType": "crypto"
       },
       {
         "pair": "ZECUSDT",
         "status": "ok",
-        "conv": -5,
+        "conv": -4,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7194,5 +7159,71 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-09T02:30:53.227Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-09T02:30:53.635Z",
+    "job": "leaderboard-decider",
+    "action": "stop_hit",
+    "sym": "BINANCE:BTCUSDT",
+    "price": 47245.35,
+    "stop": 47262.82,
+    "entry": 47740.22,
+    "pnlPct": "-1.04",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-09T02:30:55.214Z",
+    "job": "leaderboard-decider",
+    "action": "positions_pushed",
+    "count": 6
+  },
+  {
+    "timestamp": "2026-12-09T02:30:55.217Z",
+    "job": "leaderboard-decider",
+    "action": "history_recorded",
+    "rows": 1,
+    "totalKept": 895
+  },
+  {
+    "timestamp": "2026-12-09T02:30:55.498Z",
+    "job": "leaderboard-decider",
+    "action": "monitor_complete",
+    "openBefore": 6,
+    "openAfter": 6,
+    "alerts": 1
+  },
+  {
+    "timestamp": "2026-12-09T02:30:55.500Z",
+    "job": "leaderboard-decider",
+    "action": "no_candidates",
+    "bestConv": 5
+  },
+  {
+    "timestamp": "2026-12-09T02:30:55.501Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-09T02:30:58.042Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 6,
+    "monitored": 5
   }
 ]
