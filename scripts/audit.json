@@ -7688,7 +7688,7 @@
     "monitored": 12
   },
   {
-    "timestamp": "2026-12-10T03:25:54.879Z",
+    "timestamp": "2026-12-10T03:25:54.716Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -7721,7 +7721,7 @@
       {
         "pair": "BTCUSDT",
         "status": "ok",
-        "conv": 8,
+        "conv": 9,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7784,7 +7784,7 @@
       {
         "pair": "SOLUSDT",
         "status": "ok",
-        "conv": 8,
+        "conv": 9,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -8000,5 +8000,109 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-10T03:25:54.783Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-10T03:25:55.181Z",
+    "job": "leaderboard-decider",
+    "action": "tp1_hit_sell",
+    "sym": "BINANCE:ZECUSDT",
+    "price": 814.69,
+    "t1": 803.41,
+    "liveConv": 7,
+    "liveBullConf": 0,
+    "pnlPct": "4.03",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-10T03:25:56.678Z",
+    "job": "leaderboard-decider",
+    "action": "positions_push_failed",
+    "error": "PUT 409 is at 9a25477fe1465803562fbba825c607e2602339e9 but expected e4d994109be4cf52d45fa5621956ab2acd39d94a"
+  },
+  {
+    "timestamp": "2026-12-10T03:25:56.682Z",
+    "job": "leaderboard-decider",
+    "action": "history_recorded",
+    "rows": 1,
+    "totalKept": 959
+  },
+  {
+    "timestamp": "2026-12-10T03:25:56.941Z",
+    "job": "leaderboard-decider",
+    "action": "monitor_complete",
+    "openBefore": 12,
+    "openAfter": 12,
+    "alerts": 1
+  },
+  {
+    "timestamp": "2026-12-10T03:25:56.944Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 5 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-10T03:25:56.947Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-10T03:25:56.950Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-10T03:25:59.117Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 12,
+    "monitored": 12
+  },
+  {
+    "timestamp": "2026-12-10T03:26:01.666Z",
+    "job": "alert-runner",
+    "action": "t1_hit",
+    "sym": "BINANCE:ZECUSDT",
+    "pair": "ZEC",
+    "price": 815.75,
+    "t1": 803.41,
+    "entry": 783.13,
+    "pnlPct": "4.17"
+  },
+  {
+    "timestamp": "2026-12-10T03:26:03.551Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_start",
+    "swept": 0,
+    "remaining": 12
+  },
+  {
+    "timestamp": "2026-12-10T03:26:05.066Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_pushed",
+    "swept": 0,
+    "remaining": 12,
+    "statusChanged": true
   }
 ]
