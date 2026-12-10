@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10T07:40:56.266Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 14,
-    "monitored": 14
-  },
-  {
     "timestamp": "2026-12-10T07:43:04.016Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
@@ -7131,7 +7124,7 @@
     "monitored": 11
   },
   {
-    "timestamp": "2026-12-10T08:40:55.335Z",
+    "timestamp": "2026-12-10T08:40:55.866Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -7276,7 +7269,7 @@
       {
         "pair": "ZECUSDT",
         "status": "ok",
-        "conv": 9,
+        "conv": 8,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7443,5 +7436,120 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-10T08:40:55.916Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-10T08:40:56.311Z",
+    "job": "leaderboard-decider",
+    "action": "stop_hit",
+    "sym": "BINANCE:ETHUSDT",
+    "price": 1468.46,
+    "stop": 1469.35,
+    "entry": 1484.19,
+    "pnlPct": "-1.06",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-10T08:40:57.809Z",
+    "job": "leaderboard-decider",
+    "action": "positions_push_failed",
+    "error": "PUT 409 is at e6fc9a3fdd25af22b864d652f22703b75c0108fe but expected e683d3730d852d94fd03d8a792bf0787d9665834"
+  },
+  {
+    "timestamp": "2026-12-10T08:40:57.814Z",
+    "job": "leaderboard-decider",
+    "action": "history_recorded",
+    "rows": 1,
+    "totalKept": 970
+  },
+  {
+    "timestamp": "2026-12-10T08:40:58.082Z",
+    "job": "leaderboard-decider",
+    "action": "monitor_complete",
+    "openBefore": 12,
+    "openAfter": 12,
+    "alerts": 1
+  },
+  {
+    "timestamp": "2026-12-10T08:40:58.085Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": false,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 5 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%",
+      "BTC 4H bias is LEAN BEAR — new buys paused (market-regime gate)"
+    ]
+  },
+  {
+    "timestamp": "2026-12-10T08:40:58.088Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-10T08:40:58.089Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-10T08:41:00.852Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 12,
+    "monitored": 11
+  },
+  {
+    "timestamp": "2026-12-10T08:41:02.337Z",
+    "job": "alert-runner",
+    "action": "stop_hit",
+    "sym": "BINANCE:ETHUSDT",
+    "pair": "ETH",
+    "price": 1467.98,
+    "entry": 1484.19,
+    "stop": 1469.35,
+    "pnlPct": "-1.09"
+  },
+  {
+    "timestamp": "2026-12-10T08:41:04.312Z",
+    "job": "alert-runner",
+    "action": "stop_hit",
+    "sym": "BINANCE:UNIUSDT",
+    "pair": "UNI",
+    "price": 3.91,
+    "entry": 3.9507,
+    "stop": 3.9112,
+    "pnlPct": "-1.03"
+  },
+  {
+    "timestamp": "2026-12-10T08:41:05.006Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_start",
+    "swept": 0,
+    "remaining": 12
+  },
+  {
+    "timestamp": "2026-12-10T08:41:06.544Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_pushed",
+    "swept": 0,
+    "remaining": 12,
+    "statusChanged": true
   }
 ]
