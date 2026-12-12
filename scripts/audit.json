@@ -1,5 +1,16 @@
 [
   {
+    "timestamp": "2026-12-12T18:20:44.684Z",
+    "job": "alert-runner",
+    "action": "stop_hit",
+    "sym": "BINANCE:UNIUSDT",
+    "pair": "UNI",
+    "price": 3.794,
+    "entry": 3.8333,
+    "stop": 3.795,
+    "pnlPct": "-1.03"
+  },
+  {
     "timestamp": "2026-12-12T18:20:45.285Z",
     "job": "alert-runner",
     "action": "stop_hit",
@@ -6276,7 +6287,7 @@
     "monitored": 5
   },
   {
-    "timestamp": "2026-12-12T19:20:44.846Z",
+    "timestamp": "2026-12-12T19:20:41.905Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -6414,14 +6425,14 @@
       {
         "pair": "XRPUSDT",
         "status": "ok",
-        "conv": -1,
+        "conv": -2,
         "session": "24/7",
         "assetType": "crypto"
       },
       {
         "pair": "ZECUSDT",
         "status": "ok",
-        "conv": 1,
+        "conv": 3,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6588,5 +6599,50 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-12T19:20:41.952Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-12T19:20:42.461Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 7 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-12T19:20:42.464Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-12T19:20:42.465Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-12T19:20:44.261Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 5,
+    "monitored": 5
   }
 ]
