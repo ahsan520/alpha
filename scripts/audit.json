@@ -1,35 +1,5 @@
 [
   {
-    "timestamp": "2026-12-15T22:41:02.710Z",
-    "job": "leaderboard-decider",
-    "action": "market_guard",
-    "canBuy": false,
-    "closeAll": false,
-    "sizeMult": 0.25,
-    "reasons": [
-      "Fear & Greed: 5 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%",
-      "BTC 4H bias is BEAR 4H — new buys paused (market-regime gate)"
-    ]
-  },
-  {
-    "timestamp": "2026-12-15T22:41:02.714Z",
-    "job": "leaderboard-decider",
-    "action": "buy_cycle_complete",
-    "signalsFound": 0
-  },
-  {
-    "timestamp": "2026-12-15T22:41:02.716Z",
-    "job": "leaderboard-decider",
-    "action": "job_complete"
-  },
-  {
-    "timestamp": "2026-12-15T22:41:04.919Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 0,
-    "monitored": 0
-  },
-  {
     "timestamp": "2026-12-15T22:46:03.342Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
@@ -4892,7 +4862,7 @@
     "monitored": 0
   },
   {
-    "timestamp": "2026-12-15T23:41:00.150Z",
+    "timestamp": "2026-12-15T23:41:01.302Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -5204,5 +5174,39 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-15T23:41:01.356Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-15T23:41:04.749Z",
+    "job": "leaderboard-decider",
+    "action": "no_candidates",
+    "bestConv": 4
+  },
+  {
+    "timestamp": "2026-12-15T23:41:04.751Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-15T23:41:06.881Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 0,
+    "monitored": 0
   }
 ]
