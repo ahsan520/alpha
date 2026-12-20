@@ -4629,7 +4629,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-20T18:11:01.690Z",
+    "timestamp": "2026-12-20T18:11:02.231Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -4704,7 +4704,7 @@
       {
         "pair": "LINKUSDT",
         "status": "ok",
-        "conv": 7,
+        "conv": 8,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -4774,7 +4774,7 @@
       {
         "pair": "ZECUSDT",
         "status": "ok",
-        "conv": -4,
+        "conv": -5,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -4941,5 +4941,115 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-20T18:11:02.297Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-20T18:11:02.648Z",
+    "job": "leaderboard-decider",
+    "action": "position_evicted",
+    "sym": "BINANCE:SUIUSDT",
+    "status": "stopped"
+  },
+  {
+    "timestamp": "2026-12-20T18:11:02.650Z",
+    "job": "leaderboard-decider",
+    "action": "stop_hit",
+    "sym": "BINANCE:RENDERUSDT",
+    "price": 1.062,
+    "stop": 1.0636,
+    "entry": 1.0743,
+    "pnlPct": "-1.14",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-20T18:11:03.705Z",
+    "job": "leaderboard-decider",
+    "action": "positions_push_failed",
+    "error": "PUT 409 is at 8b60d843ff29b07be147443e19b7941d8f13c41d but expected 453954393c3258d5b99ff5a182f0557d36a3994e"
+  },
+  {
+    "timestamp": "2026-12-20T18:11:03.709Z",
+    "job": "leaderboard-decider",
+    "action": "history_recorded",
+    "rows": 1,
+    "totalKept": 972
+  },
+  {
+    "timestamp": "2026-12-20T18:11:03.962Z",
+    "job": "leaderboard-decider",
+    "action": "monitor_complete",
+    "openBefore": 11,
+    "openAfter": 10,
+    "alerts": 1
+  },
+  {
+    "timestamp": "2026-12-20T18:11:03.965Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 13 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-20T18:11:03.970Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-20T18:11:03.972Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-20T18:11:05.573Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 11,
+    "monitored": 10
+  },
+  {
+    "timestamp": "2026-12-20T18:11:09.329Z",
+    "job": "alert-runner",
+    "action": "stop_hit",
+    "sym": "BINANCE:RENDERUSDT",
+    "pair": "RENDER",
+    "price": 1.062,
+    "entry": 1.0743,
+    "stop": 1.0636,
+    "pnlPct": "-1.14"
+  },
+  {
+    "timestamp": "2026-12-20T18:11:09.766Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_start",
+    "swept": 0,
+    "remaining": 11
+  },
+  {
+    "timestamp": "2026-12-20T18:11:10.887Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_pushed",
+    "swept": 0,
+    "remaining": 11,
+    "statusChanged": true
   }
 ]
