@@ -7365,7 +7365,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-22T23:26:04.033Z",
+    "timestamp": "2026-12-22T23:26:04.200Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -7405,7 +7405,7 @@
       {
         "pair": "DOGEUSDT",
         "status": "ok",
-        "conv": 6,
+        "conv": 5,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7510,7 +7510,7 @@
       {
         "pair": "ZECUSDT",
         "status": "ok",
-        "conv": 7,
+        "conv": 9,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7677,5 +7677,130 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-22T23:26:04.269Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-22T23:26:04.756Z",
+    "job": "leaderboard-decider",
+    "action": "stop_hit",
+    "sym": "BINANCE:LINKUSDT",
+    "price": 7.929,
+    "stop": 7.9438,
+    "entry": 8.024,
+    "pnlPct": "-1.18",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-22T23:26:04.760Z",
+    "job": "leaderboard-decider",
+    "action": "stop_hit",
+    "sym": "BINANCE:ZECUSDT",
+    "price": 794.4,
+    "stop": 798.95,
+    "entry": 807.02,
+    "pnlPct": "-1.56",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-22T23:26:06.357Z",
+    "job": "leaderboard-decider",
+    "action": "positions_push_failed",
+    "error": "PUT 409 is at 2bafeff3f7e1b244b055b350fc9d21533c72218c but expected 48f7c1e96b0ec56423d9012a0e93112097c9a68d"
+  },
+  {
+    "timestamp": "2026-12-22T23:26:06.362Z",
+    "job": "leaderboard-decider",
+    "action": "history_recorded",
+    "rows": 2,
+    "totalKept": 1000
+  },
+  {
+    "timestamp": "2026-12-22T23:26:07.286Z",
+    "job": "leaderboard-decider",
+    "action": "monitor_complete",
+    "openBefore": 18,
+    "openAfter": 18,
+    "alerts": 2
+  },
+  {
+    "timestamp": "2026-12-22T23:26:07.289Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 12 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-22T23:26:07.294Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-22T23:26:07.297Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-22T23:26:09.291Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 18,
+    "monitored": 18
+  },
+  {
+    "timestamp": "2026-12-22T23:26:11.488Z",
+    "job": "alert-runner",
+    "action": "stop_hit",
+    "sym": "BINANCE:LINKUSDT",
+    "pair": "LINK",
+    "price": 7.929,
+    "entry": 8.024,
+    "stop": 7.9438,
+    "pnlPct": "-1.18"
+  },
+  {
+    "timestamp": "2026-12-22T23:26:13.746Z",
+    "job": "alert-runner",
+    "action": "stop_hit",
+    "sym": "BINANCE:ZECUSDT",
+    "pair": "ZEC",
+    "price": 794.9,
+    "entry": 807.02,
+    "stop": 795.76,
+    "pnlPct": "-1.50"
+  },
+  {
+    "timestamp": "2026-12-22T23:26:14.050Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_start",
+    "swept": 0,
+    "remaining": 18
+  },
+  {
+    "timestamp": "2026-12-22T23:26:15.688Z",
+    "job": "alert-runner",
+    "action": "positions_sweep_pushed",
+    "swept": 0,
+    "remaining": 18,
+    "statusChanged": true
   }
 ]
