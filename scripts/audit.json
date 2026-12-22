@@ -1,16 +1,5 @@
 [
   {
-    "timestamp": "2026-12-22T10:26:07.022Z",
-    "job": "leaderboard-decider",
-    "action": "no_candidates",
-    "bestConv": 8
-  },
-  {
-    "timestamp": "2026-12-22T10:26:07.024Z",
-    "job": "leaderboard-decider",
-    "action": "job_complete"
-  },
-  {
     "timestamp": "2026-12-22T10:26:08.801Z",
     "job": "alert-runner",
     "action": "positions_check",
@@ -6119,7 +6108,7 @@
     "monitored": 3
   },
   {
-    "timestamp": "2026-12-22T11:26:05.405Z",
+    "timestamp": "2026-12-22T11:26:04.818Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -6166,7 +6155,7 @@
       {
         "pair": "ETHUSDT",
         "status": "ok",
-        "conv": -1,
+        "conv": 0,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6194,7 +6183,7 @@
       {
         "pair": "LINKUSDT",
         "status": "ok",
-        "conv": 0,
+        "conv": 1,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6215,7 +6204,7 @@
       {
         "pair": "SOLUSDT",
         "status": "ok",
-        "conv": -2,
+        "conv": -1,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6431,5 +6420,39 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-22T11:26:04.869Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-22T11:26:05.191Z",
+    "job": "leaderboard-decider",
+    "action": "no_candidates",
+    "bestConv": 8
+  },
+  {
+    "timestamp": "2026-12-22T11:26:05.193Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-22T11:26:07.627Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 3,
+    "monitored": 3
   }
 ]
