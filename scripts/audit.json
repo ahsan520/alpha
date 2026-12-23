@@ -1,87 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23T14:46:01.326Z",
-    "job": "leaderboard-decider",
-    "action": "position_evicted",
-    "sym": "BINANCE:DOGEUSDT",
-    "status": "stopped"
-  },
-  {
-    "timestamp": "2026-12-23T14:46:01.328Z",
-    "job": "leaderboard-decider",
-    "action": "position_evicted",
-    "sym": "BINANCE:ZECUSDT",
-    "status": "stopped"
-  },
-  {
-    "timestamp": "2026-12-23T14:46:01.331Z",
-    "job": "leaderboard-decider",
-    "action": "stop_hit",
-    "sym": "TSX:HTAE.TO",
-    "price": 18.079999923706055,
-    "stop": 18.36,
-    "entry": 18.55,
-    "pnlPct": "-2.53",
-    "closeReason": "already_closed"
-  },
-  {
-    "timestamp": "2026-12-23T14:46:01.333Z",
-    "job": "leaderboard-decider",
-    "action": "position_evicted",
-    "sym": "TSX:TXF.TO",
-    "status": "stopped"
-  },
-  {
-    "timestamp": "2026-12-23T14:46:02.836Z",
-    "job": "leaderboard-decider",
-    "action": "positions_pushed",
-    "count": 5
-  },
-  {
-    "timestamp": "2026-12-23T14:46:02.840Z",
-    "job": "leaderboard-decider",
-    "action": "history_recorded",
-    "rows": 1,
-    "totalKept": 1048
-  },
-  {
-    "timestamp": "2026-12-23T14:46:03.221Z",
-    "job": "leaderboard-decider",
-    "action": "monitor_complete",
-    "openBefore": 8,
-    "openAfter": 5,
-    "alerts": 1
-  },
-  {
-    "timestamp": "2026-12-23T14:46:03.223Z",
-    "job": "leaderboard-decider",
-    "action": "market_guard",
-    "canBuy": true,
-    "closeAll": false,
-    "sizeMult": 0.25,
-    "reasons": [
-      "Fear & Greed: 10 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
-    ]
-  },
-  {
-    "timestamp": "2026-12-23T14:46:03.240Z",
-    "job": "leaderboard-decider",
-    "action": "buy_cycle_complete",
-    "signalsFound": 0
-  },
-  {
-    "timestamp": "2026-12-23T14:46:03.242Z",
-    "job": "leaderboard-decider",
-    "action": "job_complete"
-  },
-  {
-    "timestamp": "2026-12-23T14:46:05.560Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 5,
-    "monitored": 4
-  },
-  {
     "timestamp": "2026-12-23T14:48:16.936Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
@@ -6953,7 +6871,7 @@
     "monitored": 4
   },
   {
-    "timestamp": "2026-12-23T15:46:01.120Z",
+    "timestamp": "2026-12-23T15:46:01.463Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -6993,7 +6911,7 @@
       {
         "pair": "DOGEUSDT",
         "status": "ok",
-        "conv": 1,
+        "conv": 0,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7279,5 +7197,93 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-23T15:46:01.526Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-23T15:46:01.849Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 10 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:46:01.867Z",
+    "job": "leaderboard-decider",
+    "action": "position_opened",
+    "pair": "ZECUSDT",
+    "sym": "BINANCE:ZECUSDT",
+    "setup": "BREAKOUT",
+    "score": 6
+  },
+  {
+    "timestamp": "2026-12-23T15:46:01.872Z",
+    "job": "leaderboard-decider",
+    "action": "mexc_blocked",
+    "strategy": "topN",
+    "reasons": [
+      "grade below EXEC_MIN_GRADE (B)"
+    ],
+    "symbols": [
+      "ZECUSDT"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:46:02.293Z",
+    "job": "leaderboard-decider",
+    "action": "mexc_blocked",
+    "strategy": "topN",
+    "reasons": [
+      "zero balance (paper)"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:46:03.833Z",
+    "job": "leaderboard-decider",
+    "action": "positions_push_failed",
+    "error": "PUT 409 is at 915b494b48749a5372b80c80ab1a6ff1660d40fd but expected 5a5dd78a38fc00fe916f12545c4adac69dad00ef"
+  },
+  {
+    "timestamp": "2026-12-23T15:46:04.156Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 1,
+    "positionsOpened": 1,
+    "recommended": [
+      "ZEC"
+    ],
+    "caution": [
+      "ZEC"
+    ]
+  },
+  {
+    "timestamp": "2026-12-23T15:46:04.158Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-23T15:46:08.588Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 4,
+    "monitored": 4
   }
 ]
