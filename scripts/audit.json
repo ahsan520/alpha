@@ -7284,7 +7284,7 @@
     "monitored": 22
   },
   {
-    "timestamp": "2026-12-24T15:51:00.493Z",
+    "timestamp": "2026-12-24T15:51:01.515Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -7610,5 +7610,71 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-24T15:51:01.580Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-24T15:51:01.894Z",
+    "job": "leaderboard-decider",
+    "action": "position_evicted",
+    "sym": "BINANCE:NEARUSDT",
+    "status": "stopped"
+  },
+  {
+    "timestamp": "2026-12-24T15:51:03.245Z",
+    "job": "leaderboard-decider",
+    "action": "positions_push_failed",
+    "error": "PUT 409 is at 1d344526600d9d3da599d157d3d79a1363cad5fb but expected 34290a68268a6ef621751984626a2f37a809bf4d"
+  },
+  {
+    "timestamp": "2026-12-24T15:51:03.248Z",
+    "job": "leaderboard-decider",
+    "action": "monitor_complete",
+    "openBefore": 23,
+    "openAfter": 22,
+    "alerts": 0
+  },
+  {
+    "timestamp": "2026-12-24T15:51:03.252Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 13 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-24T15:51:03.271Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-24T15:51:03.273Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-24T15:51:05.791Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 23,
+    "monitored": 22
   }
 ]
