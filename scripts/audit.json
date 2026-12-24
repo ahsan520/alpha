@@ -1,90 +1,5 @@
 [
   {
-    "timestamp": "2026-12-24T14:41:03.427Z",
-    "job": "leaderboard-decider",
-    "action": "positions_pushed",
-    "count": 21
-  },
-  {
-    "timestamp": "2026-12-24T14:41:03.431Z",
-    "job": "leaderboard-decider",
-    "action": "history_recorded",
-    "rows": 1,
-    "totalKept": 1072
-  },
-  {
-    "timestamp": "2026-12-24T14:41:03.853Z",
-    "job": "leaderboard-decider",
-    "action": "monitor_complete",
-    "openBefore": 25,
-    "openAfter": 21,
-    "alerts": 1
-  },
-  {
-    "timestamp": "2026-12-24T14:41:03.863Z",
-    "job": "leaderboard-decider",
-    "action": "market_guard",
-    "canBuy": true,
-    "closeAll": false,
-    "sizeMult": 0.25,
-    "reasons": [
-      "Fear & Greed: 13 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
-    ]
-  },
-  {
-    "timestamp": "2026-12-24T14:41:03.877Z",
-    "job": "leaderboard-decider",
-    "action": "position_opened",
-    "pair": "UNIUSDT",
-    "sym": "BINANCE:UNIUSDT",
-    "setup": "BREAKOUT",
-    "score": 7
-  },
-  {
-    "timestamp": "2026-12-24T14:41:03.879Z",
-    "job": "leaderboard-decider",
-    "action": "position_opened",
-    "pair": "ETHY.TO",
-    "sym": "TSX:ETHY.TO",
-    "setup": "WATCHING",
-    "score": 7
-  },
-  {
-    "timestamp": "2026-12-24T14:41:03.884Z",
-    "job": "leaderboard-decider",
-    "action": "mexc_blocked",
-    "strategy": "topN",
-    "reasons": [
-      "zero balance (paper)"
-    ]
-  },
-  {
-    "timestamp": "2026-12-24T14:41:05.458Z",
-    "job": "leaderboard-decider",
-    "action": "positions_pushed",
-    "count": 23
-  },
-  {
-    "timestamp": "2026-12-24T14:41:05.732Z",
-    "job": "leaderboard-decider",
-    "action": "buy_cycle_complete",
-    "signalsFound": 2,
-    "positionsOpened": 2,
-    "recommended": [
-      "UNI",
-      "ETHY"
-    ],
-    "caution": [
-      "UNI",
-      "ETHY"
-    ]
-  },
-  {
-    "timestamp": "2026-12-24T14:41:05.734Z",
-    "job": "leaderboard-decider",
-    "action": "job_complete"
-  },
-  {
     "timestamp": "2026-12-24T14:41:09.335Z",
     "job": "alert-runner",
     "action": "positions_check",
@@ -7016,7 +6931,7 @@
     "statusChanged": true
   },
   {
-    "timestamp": "2026-12-24T15:41:02.661Z",
+    "timestamp": "2026-12-24T15:41:02.222Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -7063,7 +6978,7 @@
       {
         "pair": "ETHUSDT",
         "status": "ok",
-        "conv": 6,
+        "conv": 4,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7342,5 +7257,82 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-24T15:41:02.290Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-24T15:41:05.688Z",
+    "job": "leaderboard-decider",
+    "action": "stop_hit",
+    "sym": "BINANCE:NEARUSDT",
+    "price": 2.25,
+    "stop": 2.2563,
+    "entry": 2.2791,
+    "pnlPct": "-1.28",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-24T15:41:07.008Z",
+    "job": "leaderboard-decider",
+    "action": "positions_pushed",
+    "count": 24
+  },
+  {
+    "timestamp": "2026-12-24T15:41:07.013Z",
+    "job": "leaderboard-decider",
+    "action": "history_recorded",
+    "rows": 1,
+    "totalKept": 1079
+  },
+  {
+    "timestamp": "2026-12-24T15:41:07.289Z",
+    "job": "leaderboard-decider",
+    "action": "monitor_complete",
+    "openBefore": 24,
+    "openAfter": 24,
+    "alerts": 1
+  },
+  {
+    "timestamp": "2026-12-24T15:41:07.293Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 13 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-24T15:41:07.313Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-24T15:41:07.316Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-24T15:41:09.163Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 24,
+    "monitored": 22
   }
 ]
