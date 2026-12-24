@@ -7129,7 +7129,7 @@
     "monitored": 23
   },
   {
-    "timestamp": "2026-12-24T15:11:01.462Z",
+    "timestamp": "2026-12-24T15:11:06.873Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -7148,7 +7148,7 @@
       {
         "pair": "APTUSDT",
         "status": "ok",
-        "conv": 10,
+        "conv": 8,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7169,7 +7169,7 @@
       {
         "pair": "DOGEUSDT",
         "status": "ok",
-        "conv": 9,
+        "conv": 10,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7183,7 +7183,7 @@
       {
         "pair": "FETUSDT",
         "status": "ok",
-        "conv": 7,
+        "conv": 8,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7225,14 +7225,14 @@
       {
         "pair": "SOLUSDT",
         "status": "ok",
-        "conv": 7,
+        "conv": 6,
         "session": "24/7",
         "assetType": "crypto"
       },
       {
         "pair": "SUIUSDT",
         "status": "ok",
-        "conv": 11,
+        "conv": 8,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7246,7 +7246,7 @@
       {
         "pair": "UNIUSDT",
         "status": "ok",
-        "conv": 9,
+        "conv": 10,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7267,14 +7267,14 @@
       {
         "pair": "XRPUSDT",
         "status": "ok",
-        "conv": 8,
+        "conv": 9,
         "session": "24/7",
         "assetType": "crypto"
       },
       {
         "pair": "ZECUSDT",
         "status": "ok",
-        "conv": 7,
+        "conv": 9,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7455,5 +7455,150 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-24T15:11:06.937Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-24T15:11:10.420Z",
+    "job": "leaderboard-decider",
+    "action": "tp1_hit_sell",
+    "sym": "BINANCE:SUIUSDT",
+    "price": 0.5904,
+    "t1": 0.5904,
+    "liveConv": 8,
+    "liveBullConf": 0,
+    "pnlPct": "3.63",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-24T15:11:10.423Z",
+    "job": "leaderboard-decider",
+    "action": "tp1_hit_sell",
+    "sym": "BINANCE:NEARUSDT",
+    "price": 2.28,
+    "t1": 2.2742,
+    "liveConv": 10,
+    "liveBullConf": 0,
+    "pnlPct": "2.85",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-24T15:11:10.429Z",
+    "job": "leaderboard-decider",
+    "action": "tp1_hit_sell",
+    "sym": "BINANCE:XLMUSDT",
+    "price": 0.1211,
+    "t1": 0.1202,
+    "liveConv": 8,
+    "liveBullConf": 0,
+    "pnlPct": "3.33",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-24T15:11:10.432Z",
+    "job": "leaderboard-decider",
+    "action": "tp1_hit_sell",
+    "sym": "BINANCE:IMXUSDT",
+    "price": 0.0727,
+    "t1": 0.0724,
+    "liveConv": 10,
+    "liveBullConf": 0,
+    "pnlPct": "2.97",
+    "closeReason": "already_closed"
+  },
+  {
+    "timestamp": "2026-12-24T15:11:12.040Z",
+    "job": "leaderboard-decider",
+    "action": "positions_pushed",
+    "count": 23
+  },
+  {
+    "timestamp": "2026-12-24T15:11:12.044Z",
+    "job": "leaderboard-decider",
+    "action": "history_recorded",
+    "rows": 4,
+    "totalKept": 1078
+  },
+  {
+    "timestamp": "2026-12-24T15:11:13.886Z",
+    "job": "leaderboard-decider",
+    "action": "monitor_complete",
+    "openBefore": 23,
+    "openAfter": 23,
+    "alerts": 4
+  },
+  {
+    "timestamp": "2026-12-24T15:11:13.890Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 13 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-24T15:11:13.910Z",
+    "job": "leaderboard-decider",
+    "action": "position_opened",
+    "pair": "BTCUSDT",
+    "sym": "BINANCE:BTCUSDT",
+    "setup": "BREAKOUT",
+    "score": 10
+  },
+  {
+    "timestamp": "2026-12-24T15:11:13.915Z",
+    "job": "leaderboard-decider",
+    "action": "mexc_blocked",
+    "strategy": "topN",
+    "reasons": [
+      "zero balance (paper)"
+    ]
+  },
+  {
+    "timestamp": "2026-12-24T15:11:15.207Z",
+    "job": "leaderboard-decider",
+    "action": "positions_pushed",
+    "count": 24
+  },
+  {
+    "timestamp": "2026-12-24T15:11:15.537Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 1,
+    "positionsOpened": 1,
+    "recommended": [
+      "BTC"
+    ],
+    "caution": [
+      "BTC"
+    ]
+  },
+  {
+    "timestamp": "2026-12-24T15:11:15.540Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-24T15:11:18.909Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 24,
+    "monitored": 24
   }
 ]
