@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2026-12-25T04:56:03.023Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 25,
-    "monitored": 25
-  },
-  {
     "timestamp": "2026-12-25T05:01:05.043Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
@@ -6164,7 +6157,7 @@
     "monitored": 25
   },
   {
-    "timestamp": "2026-12-25T05:56:02.023Z",
+    "timestamp": "2026-12-25T05:56:01.337Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -6246,7 +6239,7 @@
       {
         "pair": "NEARUSDT",
         "status": "ok",
-        "conv": 7,
+        "conv": 9,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6281,7 +6274,7 @@
       {
         "pair": "UNIUSDT",
         "status": "ok",
-        "conv": 9,
+        "conv": 8,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6476,5 +6469,50 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-25T05:56:01.406Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-25T05:56:01.724Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 15 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T05:56:01.729Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-25T05:56:01.731Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-25T05:56:04.036Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 25,
+    "monitored": 25
   }
 ]
