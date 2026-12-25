@@ -1,55 +1,5 @@
 [
   {
-    "timestamp": "2026-12-25T06:03:03.945Z",
-    "job": "leaderboard-decider",
-    "action": "positions_pushed",
-    "count": 25
-  },
-  {
-    "timestamp": "2026-12-25T06:03:04.046Z",
-    "job": "leaderboard-decider",
-    "action": "history_recorded",
-    "rows": 1,
-    "totalKept": 1113
-  },
-  {
-    "timestamp": "2026-12-25T06:03:04.515Z",
-    "job": "leaderboard-decider",
-    "action": "monitor_complete",
-    "openBefore": 25,
-    "openAfter": 25,
-    "alerts": 1
-  },
-  {
-    "timestamp": "2026-12-25T06:03:04.517Z",
-    "job": "leaderboard-decider",
-    "action": "market_guard",
-    "canBuy": true,
-    "closeAll": false,
-    "sizeMult": 0.25,
-    "reasons": [
-      "Fear & Greed: 15 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
-    ]
-  },
-  {
-    "timestamp": "2026-12-25T06:03:04.521Z",
-    "job": "leaderboard-decider",
-    "action": "buy_cycle_complete",
-    "signalsFound": 0
-  },
-  {
-    "timestamp": "2026-12-25T06:03:04.523Z",
-    "job": "leaderboard-decider",
-    "action": "job_complete"
-  },
-  {
-    "timestamp": "2026-12-25T06:03:06.265Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 25,
-    "monitored": 25
-  },
-  {
     "timestamp": "2026-12-25T06:06:01.623Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
@@ -6717,7 +6667,7 @@
     "monitored": 24
   },
   {
-    "timestamp": "2026-12-25T07:03:03.899Z",
+    "timestamp": "2026-12-25T07:03:06.828Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -6799,7 +6749,7 @@
       {
         "pair": "NEARUSDT",
         "status": "ok",
-        "conv": 2,
+        "conv": 3,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6820,7 +6770,7 @@
       {
         "pair": "SUIUSDT",
         "status": "ok",
-        "conv": 8,
+        "conv": 9,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6834,7 +6784,7 @@
       {
         "pair": "UNIUSDT",
         "status": "ok",
-        "conv": 6,
+        "conv": 7,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7029,5 +6979,50 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-25T07:03:06.889Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-25T07:03:07.871Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 15 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T07:03:07.878Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-25T07:03:07.880Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-25T07:03:10.369Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 24,
+    "monitored": 24
   }
 ]
