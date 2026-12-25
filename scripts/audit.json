@@ -1,59 +1,5 @@
 [
   {
-    "timestamp": "2026-12-25T15:01:02.756Z",
-    "job": "leaderboard-decider",
-    "action": "stop_hit",
-    "sym": "BINANCE:ETHUSDT",
-    "price": 1575.23,
-    "stop": 1577.29,
-    "entry": 1593.22,
-    "pnlPct": "-1.13",
-    "closeReason": "already_closed"
-  },
-  {
-    "timestamp": "2026-12-25T15:01:04.569Z",
-    "job": "leaderboard-decider",
-    "action": "positions_pushed",
-    "count": 14
-  },
-  {
-    "timestamp": "2026-12-25T15:01:04.574Z",
-    "job": "leaderboard-decider",
-    "action": "history_recorded",
-    "rows": 1,
-    "totalKept": 1142
-  },
-  {
-    "timestamp": "2026-12-25T15:01:04.941Z",
-    "job": "leaderboard-decider",
-    "action": "monitor_complete",
-    "openBefore": 14,
-    "openAfter": 14,
-    "alerts": 1
-  },
-  {
-    "timestamp": "2026-12-25T15:01:04.945Z",
-    "job": "leaderboard-decider",
-    "action": "market_guard",
-    "canBuy": true,
-    "closeAll": false,
-    "sizeMult": 0.25,
-    "reasons": [
-      "Fear & Greed: 15 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
-    ]
-  },
-  {
-    "timestamp": "2026-12-25T15:01:04.963Z",
-    "job": "leaderboard-decider",
-    "action": "buy_cycle_complete",
-    "signalsFound": 0
-  },
-  {
-    "timestamp": "2026-12-25T15:01:04.965Z",
-    "job": "leaderboard-decider",
-    "action": "job_complete"
-  },
-  {
     "timestamp": "2026-12-25T15:01:07.836Z",
     "job": "alert-runner",
     "action": "positions_check",
@@ -6704,7 +6650,7 @@
     "monitored": 6
   },
   {
-    "timestamp": "2026-12-25T16:01:02.048Z",
+    "timestamp": "2026-12-25T16:01:05.166Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -6800,21 +6746,21 @@
       {
         "pair": "SOLUSDT",
         "status": "ok",
-        "conv": 0,
+        "conv": 2,
         "session": "24/7",
         "assetType": "crypto"
       },
       {
         "pair": "SUIUSDT",
         "status": "ok",
-        "conv": 0,
+        "conv": 2,
         "session": "24/7",
         "assetType": "crypto"
       },
       {
         "pair": "TAOUSDT",
         "status": "ok",
-        "conv": 1,
+        "conv": 0,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -7030,5 +6976,50 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-25T16:01:05.227Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-25T16:01:05.537Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 15 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T16:01:05.557Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0
+  },
+  {
+    "timestamp": "2026-12-25T16:01:05.559Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-25T16:01:07.418Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 6,
+    "monitored": 6
   }
 ]
