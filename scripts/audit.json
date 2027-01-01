@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2027-01-01T04:40:44.594Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 3,
-    "monitored": 3
-  },
-  {
     "timestamp": "2027-01-01T04:45:42.029Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
@@ -5926,7 +5919,7 @@
     ]
   },
   {
-    "timestamp": "2027-01-01T05:40:43.375Z",
+    "timestamp": "2027-01-01T05:40:43.039Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -5973,7 +5966,7 @@
       {
         "pair": "ETHUSDT",
         "status": "ok",
-        "conv": 4,
+        "conv": 3,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6022,7 +6015,7 @@
       {
         "pair": "SOLUSDT",
         "status": "ok",
-        "conv": -6,
+        "conv": -5,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6238,5 +6231,39 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2027-01-01T05:40:43.093Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2027-01-01T05:40:43.526Z",
+    "job": "leaderboard-decider",
+    "action": "no_candidates",
+    "bestConv": 5
+  },
+  {
+    "timestamp": "2027-01-01T05:40:43.528Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2027-01-01T05:40:45.751Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 4,
+    "monitored": 4
   }
 ]
