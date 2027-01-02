@@ -1,23 +1,5 @@
 [
   {
-    "timestamp": "2027-01-02T08:15:45.814Z",
-    "job": "leaderboard-decider",
-    "action": "no_candidates",
-    "bestConv": 5
-  },
-  {
-    "timestamp": "2027-01-02T08:15:45.817Z",
-    "job": "leaderboard-decider",
-    "action": "job_complete"
-  },
-  {
-    "timestamp": "2027-01-02T08:15:47.383Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 0,
-    "monitored": 0
-  },
-  {
     "timestamp": "2027-01-02T08:20:43.263Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
@@ -6119,7 +6101,7 @@
     "monitored": 0
   },
   {
-    "timestamp": "2027-01-02T09:15:43.903Z",
+    "timestamp": "2027-01-02T09:15:44.278Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 47,
@@ -6131,7 +6113,7 @@
       {
         "pair": "AAVEUSDT",
         "status": "ok",
-        "conv": 0,
+        "conv": -1,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6215,7 +6197,7 @@
       {
         "pair": "SOLUSDT",
         "status": "ok",
-        "conv": -2,
+        "conv": -3,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6264,7 +6246,7 @@
       {
         "pair": "ZECUSDT",
         "status": "ok",
-        "conv": -1,
+        "conv": 0,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -6431,5 +6413,39 @@
         "assetType": "stock"
       }
     ]
+  },
+  {
+    "timestamp": "2027-01-02T09:15:44.343Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/alpha",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2027-01-02T09:15:44.776Z",
+    "job": "leaderboard-decider",
+    "action": "no_candidates",
+    "bestConv": 5
+  },
+  {
+    "timestamp": "2027-01-02T09:15:44.778Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2027-01-02T09:15:47.489Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 0,
+    "monitored": 0
   }
 ]
